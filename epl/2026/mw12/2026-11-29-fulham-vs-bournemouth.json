@@ -1,5 +1,53 @@
 {
-  "status": "COMMITTED",
+  "status": "REVEALED",
   "commit_utc": "2026-11-27T14:09:30.260052Z",
-  "sha256_hash": "381d9e75fa50e4ae3f89c8242a272950f77c6ade3c8c6984ad209053b7938c8a"
+  "revealed_utc": "2026-11-29T16:14:20.995401Z",
+  "sha256_hash": "381d9e75fa50e4ae3f89c8242a272950f77c6ade3c8c6984ad209053b7938c8a",
+  "canonical_payload": {
+    "schema_version": "2.0",
+    "sport": "soccer",
+    "league": "epl",
+    "match_id": "epl_2026_fulham_bournemouth",
+    "home_team": "Fulham",
+    "away_team": "Bournemouth",
+    "kickoff_utc": "2026-11-29T14:05:00Z",
+    "commit_window": "T-48h",
+    "lineup_confirmed": false,
+    "model_provenance": {
+      "model_version": "veritas-v2.0",
+      "bundle_id": "v20261125_0138-VERITAS-V2-SOCCER-EN_EPL",
+      "artifact_sha256": "7d3e3d00c6fc5e50ac605bf5b51d36e6cdcdaa5592c58dd6b800211ad2191d9a"
+    },
+    "markets": {
+      "1x2": {
+        "home_win": 0.4829,
+        "draw": 0.2381,
+        "away_win": 0.279
+      },
+      "ou_2_5": {
+        "over": 0.6078,
+        "under": 0.3922
+      },
+      "btts": {
+        "yes": 0.6197,
+        "no": 0.3803
+      }
+    },
+    "model_diagnostics": {
+      "distribution_family": "dixon_coles_poisson",
+      "entropy_score": 0.9552,
+      "parameters": {
+        "lambda_home_struct": 1.7685,
+        "lambda_away_struct": 1.3233,
+        "lambda_home_final": 1.8095,
+        "lambda_away_final": 1.332,
+        "rho": -0.0399
+      }
+    },
+    "salt": "c59fbe1db1c3b5a0a03c3a25be804ba40b22425e2965d5f4248812a2f5d79694"
+  },
+  "settlement": {
+    "actual_result": "AWAY",
+    "brier_score": 0.8097
+  }
 }
