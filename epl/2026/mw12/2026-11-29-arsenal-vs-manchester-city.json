@@ -1,5 +1,53 @@
 {
-  "status": "COMMITTED",
+  "status": "REVEALED",
   "commit_utc": "2026-11-27T16:39:57.017753Z",
-  "sha256_hash": "53e0dfa11b486f6d4bb7a3fd8c81f692ee0d7065149a9f46a4d03bb1dacba374"
+  "revealed_utc": "2026-11-29T18:38:16.654423Z",
+  "sha256_hash": "53e0dfa11b486f6d4bb7a3fd8c81f692ee0d7065149a9f46a4d03bb1dacba374",
+  "canonical_payload": {
+    "schema_version": "2.0",
+    "sport": "soccer",
+    "league": "epl",
+    "match_id": "epl_2026_arsenal_manchester_city",
+    "home_team": "Arsenal",
+    "away_team": "Manchester City",
+    "kickoff_utc": "2026-11-29T16:30:00Z",
+    "commit_window": "T-48h",
+    "lineup_confirmed": false,
+    "model_provenance": {
+      "model_version": "veritas-v2.0",
+      "bundle_id": "v20261125_0138-VERITAS-V2-SOCCER-EN_EPL",
+      "artifact_sha256": "7d3e3d00c6fc5e50ac605bf5b51d36e6cdcdaa5592c58dd6b800211ad2191d9a"
+    },
+    "markets": {
+      "1x2": {
+        "home_win": 0.4228,
+        "draw": 0.2453,
+        "away_win": 0.3319
+      },
+      "ou_2_5": {
+        "over": 0.601,
+        "under": 0.399
+      },
+      "btts": {
+        "yes": 0.6241,
+        "no": 0.3759
+      }
+    },
+    "model_diagnostics": {
+      "distribution_family": "dixon_coles_poisson",
+      "entropy_score": 0.9783,
+      "parameters": {
+        "lambda_home_struct": 1.6325,
+        "lambda_away_struct": 1.4624,
+        "lambda_home_final": 1.6601,
+        "lambda_away_final": 1.4497,
+        "rho": -0.0399
+      }
+    },
+    "salt": "28725ab0b14ad8c425e159b9d9f5d165bcf6f28ec5c2230454f9e1b8de42927e"
+  },
+  "settlement": {
+    "actual_result": "DRAW",
+    "brier_score": 0.8585
+  }
 }
