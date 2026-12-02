@@ -27,9 +27,10 @@ def compute_canonical_sha256(payload_dict: dict) -> str:
 
 
 def _validate_v2_payload(canonical_payload: dict) -> bool:
-    """Validates schema_version '2.0' envelope structure, provenance, diagnostics, and 1.0000 probability conservation."""
-    if not isinstance(canonical_payload, dict) or canonical_payload.get("schema_version") != "2.0":
+    """Validates schema_version '2.0' (CORE-5) and '2.1' (14-contract) envelopes and unit probability conservation."""
+    if not isinstance(canonical_payload, dict) or canonical_payload.get("schema_version") not in ("2.0", "2.1"):
         return False
+    sv = canonical_payload.get("schema_version")
     required_keys = (
         "schema_version",
         "sport",
@@ -106,13 +107,32 @@ def _validate_v2_payload(canonical_payload: dict) -> bool:
     markets = canonical_payload.get("markets")
     if not isinstance(markets, dict):
         return False
-    for m_key in ("1x2", "ou_2_5", "btts"):
+    total_markets = ("ou_0_5", "ou_1_5", "ou_2_5", "ou_3_5", "ou_4_5", "ou_5_5")
+    required_markets = (
+        (
+            "1x2",
+            "btts",
+            "ou_0_5",
+            "ou_1_5",
+            "ou_2_5",
+            "ou_3_5",
+            "ou_4_5",
+            "ou_5_5",
+            "home_spread_1_5",
+            "home_spread_2_5",
+            "away_spread_1_5",
+            "away_spread_2_5",
+        )
+        if sv == "2.1"
+        else ("1x2", "ou_2_5", "btts")
+    )
+    for m_key in required_markets:
         m_dict = markets.get(m_key)
         if not isinstance(m_dict, dict):
             return False
         if m_key == "1x2":
             subkeys = ("home_win", "draw", "away_win") if "draw" in m_dict else ("home_win", "away_win")
-        elif m_key == "ou_2_5":
+        elif m_key in total_markets:
             subkeys = ("over", "under")
         else:
             subkeys = ("yes", "no")
@@ -206,7 +226,7 @@ def verify_ledger(repo_root: str = ".") -> dict:
             schema_version = str(canonical_payload.get("schema_version") or doc.get("schema_version") or "1.0")
             actual_hash = compute_canonical_sha256(canonical_payload)
 
-            if schema_version == "2.0":
+            if schema_version in ("2.0", "2.1"):
                 schema_valid = _validate_v2_payload(canonical_payload)
                 hash_matches = schema_valid and (actual_hash.lower() == expected_hash.lower())
             else:
