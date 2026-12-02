@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.1.0] - 2026-12-02 (Matchweek 14 — 14-Contract Binary Surface & Settlement)
+
+### Added
+* **14-Contract `schema_version: "2.1"` Commitments**: Expanded `canonical_payload["markets"]` from `CORE-5` (`1x2`, `ou_2_5`, `btts`) to all **14 binary contracts** (`home_win`, `draw`, `away_win`, `btts`, `ou_0_5..ou_5_5`, `home_spread_1_5`, `home_spread_2_5`, `away_spread_1_5`, `away_spread_2_5`), each conserving exact unit probability (`1.0000`) at 4 decimal places.
+* **Per-Contract `[0, 1]` Binary Settlement Scoring**: Post-match `REVEALED` records include `home_score`, `away_score`, `n_contracts_scored` (`14`), `mean_binary_brier`, `mean_binary_log_loss` (with probabilities clamped to `[1e-6, 1 - 1e-6]`), and per-contract `contracts` outcomes alongside backward-compatible `actual_result` and `brier_score`.
+
+### Changed
+* **Multi-Version Verification (`verify_ledger.py`)**: Updated zero-dependency verifier to validate `schema_version` `"1.0"`, `"2.0"`, and `"2.1"` seamlessly, guaranteeing 100% `[VERIFIED]` parity across all historical MW1–MW13 records.
+
+---
+
 ## [v2.0.0] - 2026-11-24 (Matchweek 12 Veritas v2.0 Cutover)
 
 ### Added
