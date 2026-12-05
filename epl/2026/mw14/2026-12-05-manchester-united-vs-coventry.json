@@ -1,5 +1,89 @@
 {
-  "status": "COMMITTED",
+  "status": "REVEALED",
   "commit_utc": "2026-12-03T15:00:14.462818Z",
-  "sha256_hash": "276bce01a1c26370ac2b5ae23d40f7ea3238745c27cb3893fae8eb6ab7ea8ad2"
+  "revealed_utc": "2026-12-05T15:37:34.984965Z",
+  "sha256_hash": "276bce01a1c26370ac2b5ae23d40f7ea3238745c27cb3893fae8eb6ab7ea8ad2",
+  "canonical_payload": {
+    "schema_version": "2.1",
+    "sport": "soccer",
+    "league": "epl",
+    "match_id": "epl_2026_manchester_united_coventry",
+    "home_team": "Manchester United",
+    "away_team": "Coventry",
+    "kickoff_utc": "2026-12-05T15:00:00Z",
+    "commit_window": "T-48h",
+    "lineup_confirmed": false,
+    "model_provenance": {
+      "model_version": "veritas-v2.0",
+      "bundle_id": "v20261125_0138-VERITAS-V2-SOCCER-EN_EPL",
+      "artifact_sha256": "7d3e3d00c6fc5e50ac605bf5b51d36e6cdcdaa5592c58dd6b800211ad2191d9a"
+    },
+    "markets": {
+      "1x2": {
+        "home_win": 0.7058,
+        "draw": 0.172,
+        "away_win": 0.1222
+      },
+      "btts": {
+        "yes": 0.5721,
+        "no": 0.4279
+      },
+      "ou_0_5": {
+        "over": 0.966,
+        "under": 0.034
+      },
+      "ou_1_5": {
+        "over": 0.8643,
+        "under": 0.1357
+      },
+      "ou_2_5": {
+        "over": 0.6742,
+        "under": 0.3258
+      },
+      "ou_3_5": {
+        "over": 0.4575,
+        "under": 0.5425
+      },
+      "ou_4_5": {
+        "over": 0.2694,
+        "under": 0.7306
+      },
+      "ou_5_5": {
+        "over": 0.1387,
+        "under": 0.8613
+      },
+      "home_spread_1_5": {
+        "yes": 0.4901,
+        "no": 0.5099
+      },
+      "home_spread_2_5": {
+        "yes": 0.2858,
+        "no": 0.7142
+      },
+      "away_spread_1_5": {
+        "yes": 0.0408,
+        "no": 0.9592
+      },
+      "away_spread_2_5": {
+        "yes": 0.0105,
+        "no": 0.9895
+      }
+    },
+    "model_diagnostics": {
+      "distribution_family": "dixon_coles_poisson",
+      "entropy_score": 0.7332,
+      "parameters": {
+        "lambda_home_struct": 2.4517,
+        "lambda_away_struct": 0.9545,
+        "lambda_home_final": 2.507,
+        "lambda_away_final": 0.9667,
+        "rho": -0.0399
+      }
+    },
+    "salt": "c5129855beac44bc2b887e10f6208e2c643129a268800c4041c0a6ba837d5743"
+  },
+  "settlement": {
+    "actual_result": "DRAW",
+    "brier_score": 1.1987
+  }
 }
