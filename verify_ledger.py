@@ -184,6 +184,11 @@ def verify_ledger(repo_root: str = ".") -> dict:
         status = doc.get("status")
         total_commits += 1
 
+        if status == "VOID_TECHNICAL_ERROR":
+            void_reason = doc.get("void_reason") or "Voided (excluded from settled Brier metrics)"
+            print(f"🚫 [VOID] {rel_path}: {void_reason}")
+            continue
+
         if status == "COMMITTED":
             missing_reveals += 1
             expected_hash = doc.get("sha256_hash", "")
