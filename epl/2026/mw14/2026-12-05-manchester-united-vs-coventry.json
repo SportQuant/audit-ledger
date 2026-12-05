@@ -1,5 +1,5 @@
 {
-  "status": "REVEALED",
+  "status": "VOID_TECHNICAL_ERROR",
   "commit_utc": "2026-12-03T15:00:14.462818Z",
   "revealed_utc": "2026-12-05T15:37:34.984965Z",
   "sha256_hash": "276bce01a1c26370ac2b5ae23d40f7ea3238745c27cb3893fae8eb6ab7ea8ad2",
@@ -82,8 +82,6 @@
     },
     "salt": "c5129855beac44bc2b887e10f6208e2c643129a268800c4041c0a6ba837d5743"
   },
-  "settlement": {
-    "actual_result": "DRAW",
-    "brier_score": 1.1987
-  }
+  "settlement": null,
+  "void_reason": "Match postponed (PST) prior to kickoff; premature reveal 8627c50 voided and excluded from settled Brier metrics"
 }
