@@ -1,5 +1,180 @@
 {
-  "status": "COMMITTED",
+  "status": "REVEALED",
   "commit_utc": "2026-12-17T12:40:07.153134Z",
-  "sha256_hash": "209cf12d97bed3ebeffac2fa355b768fb006c4ad125daa68db253c350a9f9773"
+  "settlement": {
+    "contracts": {
+      "btts": {
+        "p_yes": 0.5606,
+        "outcome": 1,
+        "binary_brier": 0.193072,
+        "binary_log_loss": 0.578748
+      },
+      "draw": {
+        "p_yes": 0.2327,
+        "outcome": 0,
+        "binary_brier": 0.054149,
+        "binary_log_loss": 0.264877
+      },
+      "ou_0_5": {
+        "p_yes": 0.9432,
+        "outcome": 1,
+        "binary_brier": 0.003226,
+        "binary_log_loss": 0.058477
+      },
+      "ou_1_5": {
+        "p_yes": 0.7974,
+        "outcome": 1,
+        "binary_brier": 0.041047,
+        "binary_log_loss": 0.226399
+      },
+      "ou_2_5": {
+        "p_yes": 0.5652,
+        "outcome": 1,
+        "binary_brier": 0.189051,
+        "binary_log_loss": 0.570576
+      },
+      "ou_3_5": {
+        "p_yes": 0.3412,
+        "outcome": 1,
+        "binary_brier": 0.434017,
+        "binary_log_loss": 1.075286
+      },
+      "ou_4_5": {
+        "p_yes": 0.1762,
+        "outcome": 1,
+        "binary_brier": 0.678646,
+        "binary_log_loss": 1.736136
+      },
+      "ou_5_5": {
+        "p_yes": 0.0788,
+        "outcome": 0,
+        "binary_brier": 0.006209,
+        "binary_log_loss": 0.082078
+      },
+      "away_win": {
+        "p_yes": 0.2083,
+        "outcome": 1,
+        "binary_brier": 0.626789,
+        "binary_log_loss": 1.568776
+      },
+      "home_win": {
+        "p_yes": 0.559,
+        "outcome": 0,
+        "binary_brier": 0.312481,
+        "binary_log_loss": 0.81871
+      },
+      "away_spread_1_5": {
+        "p_yes": 0.0781,
+        "outcome": 1,
+        "binary_brier": 0.8499,
+        "binary_log_loss": 2.549765
+      },
+      "away_spread_2_5": {
+        "p_yes": 0.0224,
+        "outcome": 1,
+        "binary_brier": 0.955702,
+        "binary_log_loss": 3.798694
+      },
+      "home_spread_1_5": {
+        "p_yes": 0.3266,
+        "outcome": 0,
+        "binary_brier": 0.106668,
+        "binary_log_loss": 0.395416
+      },
+      "home_spread_2_5": {
+        "p_yes": 0.154,
+        "outcome": 0,
+        "binary_brier": 0.023716,
+        "binary_log_loss": 0.167236
+      }
+    },
+    "away_score": 4,
+    "home_score": 1,
+    "brier_score": 0.9934,
+    "actual_result": "AWAY",
+    "mean_binary_brier": 0.3196,
+    "n_contracts_scored": 14,
+    "mean_binary_log_loss": 0.9922
+  },
+  "sha256_hash": "209cf12d97bed3ebeffac2fa355b768fb006c4ad125daa68db253c350a9f9773",
+  "revealed_utc": "2026-12-19T14:53:02.715534Z",
+  "canonical_payload": {
+    "salt": "d61bb02acb53785cbe93bad06323a9fda8b5a982b1f6ef71b436cfa1f6cb7d43",
+    "sport": "soccer",
+    "league": "epl",
+    "markets": {
+      "1x2": {
+        "draw": 0.2327,
+        "away_win": 0.2083,
+        "home_win": 0.559
+      },
+      "btts": {
+        "no": 0.4394,
+        "yes": 0.5606
+      },
+      "ou_0_5": {
+        "over": 0.9432,
+        "under": 0.0568
+      },
+      "ou_1_5": {
+        "over": 0.7974,
+        "under": 0.2026
+      },
+      "ou_2_5": {
+        "over": 0.5652,
+        "under": 0.4348
+      },
+      "ou_3_5": {
+        "over": 0.3412,
+        "under": 0.6588
+      },
+      "ou_4_5": {
+        "over": 0.1762,
+        "under": 0.8238
+      },
+      "ou_5_5": {
+        "over": 0.0788,
+        "under": 0.9212
+      },
+      "away_spread_1_5": {
+        "no": 0.9219,
+        "yes": 0.0781
+      },
+      "away_spread_2_5": {
+        "no": 0.9776,
+        "yes": 0.0224
+      },
+      "home_spread_1_5": {
+        "no": 0.6734,
+        "yes": 0.3266
+      },
+      "home_spread_2_5": {
+        "no": 0.846,
+        "yes": 0.154
+      }
+    },
+    "match_id": "epl_2026_brentford_newcastle",
+    "away_team": "Newcastle",
+    "home_team": "Brentford",
+    "kickoff_utc": "2026-12-19T12:30:00Z",
+    "commit_window": "T-48h",
+    "schema_version": "2.1",
+    "lineup_confirmed": false,
+    "model_provenance": {
+      "bundle_id": "v20261216_1844-VERITAS-V2_1-STAGE1-EN_EPL",
+      "model_version": "veritas-v2.0",
+      "artifact_sha256": "b6351cec68d581b6631c8c638a9cdc396d59da76753865d025bb6e422c051eb1"
+    },
+    "model_diagnostics": {
+      "parameters": {
+        "rho": -0.0415,
+        "lambda_away_final": 1.0682,
+        "lambda_home_final": 1.8803,
+        "lambda_away_struct": 1.0682,
+        "lambda_home_struct": 1.8803
+      },
+      "entropy_score": 0.9022,
+      "distribution_family": "dixon_coles_poisson"
+    }
+  }
 }
