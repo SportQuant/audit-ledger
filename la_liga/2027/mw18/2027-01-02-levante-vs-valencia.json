@@ -1,5 +1,180 @@
 {
-  "status": "COMMITTED",
+  "status": "REVEALED",
   "commit_utc": "2026-12-31T15:20:33.913547Z",
-  "sha256_hash": "16bf95fdc8c7baf439e9f247739f3233f87af88cf105cf530fb1a97ec8e6f625"
+  "revealed_utc": "2027-01-02T17:21:27.221203Z",
+  "sha256_hash": "16bf95fdc8c7baf439e9f247739f3233f87af88cf105cf530fb1a97ec8e6f625",
+  "canonical_payload": {
+    "schema_version": "2.1",
+    "sport": "soccer",
+    "league": "la_liga",
+    "match_id": "la_liga_2027_levante_valencia",
+    "home_team": "Levante",
+    "away_team": "Valencia",
+    "kickoff_utc": "2027-01-02T15:15:00Z",
+    "commit_window": "T-48h",
+    "lineup_confirmed": false,
+    "model_provenance": {
+      "model_version": "veritas-v2.1",
+      "bundle_id": "v20261222_0800-VERITAS-V2_1-STAGE1-ES_LALIGA",
+      "artifact_sha256": "56c201e151bc73a758c221a94e78aae439b1f10b590c1ee845cb67d07f3bb2a7"
+    },
+    "markets": {
+      "1x2": {
+        "home_win": 0.3944,
+        "draw": 0.2669,
+        "away_win": 0.3387
+      },
+      "btts": {
+        "yes": 0.5344,
+        "no": 0.4656
+      },
+      "ou_0_5": {
+        "over": 0.9248,
+        "under": 0.0752
+      },
+      "ou_1_5": {
+        "over": 0.7386,
+        "under": 0.2614
+      },
+      "ou_2_5": {
+        "over": 0.4863,
+        "under": 0.5137
+      },
+      "ou_3_5": {
+        "over": 0.2682,
+        "under": 0.7318
+      },
+      "ou_4_5": {
+        "over": 0.1253,
+        "under": 0.8747
+      },
+      "ou_5_5": {
+        "over": 0.0505,
+        "under": 0.9495
+      },
+      "home_spread_1_5": {
+        "yes": 0.1834,
+        "no": 0.8166
+      },
+      "home_spread_2_5": {
+        "yes": 0.0668,
+        "no": 0.9332
+      },
+      "away_spread_1_5": {
+        "yes": 0.1463,
+        "no": 0.8537
+      },
+      "away_spread_2_5": {
+        "yes": 0.0492,
+        "no": 0.9508
+      }
+    },
+    "model_diagnostics": {
+      "distribution_family": "dixon_coles_poisson",
+      "entropy_score": 0.9887,
+      "parameters": {
+        "lambda_home_struct": 1.3692,
+        "lambda_away_struct": 1.2499,
+        "lambda_home_final": 1.3692,
+        "lambda_away_final": 1.2499,
+        "rho": -0.0188
+      }
+    },
+    "salt": "5c7f9f0d9dc9ab1a26acbe4ac2b8fd241d95ea283aee099a6b4743923d4ea26f"
+  },
+  "settlement": {
+    "actual_result": "DRAW",
+    "brier_score": 0.8077,
+    "home_score": 0,
+    "away_score": 0,
+    "n_contracts_scored": 14,
+    "mean_binary_brier": 0.2059,
+    "mean_binary_log_loss": 0.6124,
+    "contracts": {
+      "home_win": {
+        "p_yes": 0.3944,
+        "outcome": 0,
+        "binary_brier": 0.155551,
+        "binary_log_loss": 0.501536
+      },
+      "draw": {
+        "p_yes": 0.2669,
+        "outcome": 1,
+        "binary_brier": 0.537436,
+        "binary_log_loss": 1.320881
+      },
+      "away_win": {
+        "p_yes": 0.3387,
+        "outcome": 0,
+        "binary_brier": 0.114718,
+        "binary_log_loss": 0.413548
+      },
+      "btts": {
+        "p_yes": 0.5344,
+        "outcome": 0,
+        "binary_brier": 0.285583,
+        "binary_log_loss": 0.764428
+      },
+      "ou_0_5": {
+        "p_yes": 0.9248,
+        "outcome": 0,
+        "binary_brier": 0.855255,
+        "binary_log_loss": 2.587604
+      },
+      "ou_1_5": {
+        "p_yes": 0.7386,
+        "outcome": 0,
+        "binary_brier": 0.54553,
+        "binary_log_loss": 1.341703
+      },
+      "ou_2_5": {
+        "p_yes": 0.4863,
+        "outcome": 0,
+        "binary_brier": 0.236488,
+        "binary_log_loss": 0.666116
+      },
+      "ou_3_5": {
+        "p_yes": 0.2682,
+        "outcome": 0,
+        "binary_brier": 0.071931,
+        "binary_log_loss": 0.312248
+      },
+      "ou_4_5": {
+        "p_yes": 0.1253,
+        "outcome": 0,
+        "binary_brier": 0.0157,
+        "binary_log_loss": 0.133874
+      },
+      "ou_5_5": {
+        "p_yes": 0.0505,
+        "outcome": 0,
+        "binary_brier": 0.00255,
+        "binary_log_loss": 0.05182
+      },
+      "home_spread_1_5": {
+        "p_yes": 0.1834,
+        "outcome": 0,
+        "binary_brier": 0.033636,
+        "binary_log_loss": 0.202606
+      },
+      "away_spread_1_5": {
+        "p_yes": 0.1463,
+        "outcome": 0,
+        "binary_brier": 0.021404,
+        "binary_log_loss": 0.158175
+      },
+      "home_spread_2_5": {
+        "p_yes": 0.0668,
+        "outcome": 0,
+        "binary_brier": 0.004462,
+        "binary_log_loss": 0.069136
+      },
+      "away_spread_2_5": {
+        "p_yes": 0.0492,
+        "outcome": 0,
+        "binary_brier": 0.002421,
+        "binary_log_loss": 0.050452
+      }
+    }
+  }
 }
